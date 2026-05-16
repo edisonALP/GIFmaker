@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# ffmpeg binaries (too large for git — download separately)
+assets/ffmpeg.exe
+assets/ffprobe.exe
+assets/*.zip
+assets/ffmpeg-*/
+
+# Dev tools
+.superpowers/
+
+# OS
+.DS_Store
+Thumbs.db
